@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-sofascore"
   spec.version = Crawlora::Sofascore::VERSION
   spec.summary = "SofaScore API client for Crawlora (113 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted SofaScore API. Covers live events, match details, lineups, statistics, tournaments, and player/team data across 113 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted SofaScore API. Access live events, match details, lineups, statistics, tournaments, and player/team data. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
