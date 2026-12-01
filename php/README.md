@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted SofaScore API at `https://api.crawlora.net/api/v1`. It exposes 113 endpoints covering live events, match details, lineups, statistics, tournaments, and player/team data. It does not call or scrape SofaScore directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=sofascore-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=sofascore-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=sofascore-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=sofascore-php-pricing)
+
 ## Install
 
 ```sh

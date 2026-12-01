@@ -1,6 +1,6 @@
 {
   "name": "crawlora/sofascore",
-  "description": "Crawlora SofaScore API client with 113 endpoints for live events, match details, lineups, statistics, tournaments, and player/team data",
+  "description": "PHP client for Crawlora's hosted SofaScore API. Access live events, match details, lineups, statistics, tournaments, and player/team data.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -41,6 +41,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=sofascore-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-sofascore",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=sofascore-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-sofascore/blob/main/php/README.md"
   }
 }
